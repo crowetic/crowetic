@@ -3,6 +3,14 @@
     "events": [
       {
         "action": "Pushed code",
+        "at": "2026-11-28T19:13:21Z",
+        "key": "gitea:41676",
+        "repo": "NuQloud-Public/nuqloud-ai",
+        "source": "Gitea",
+        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
+      },
+      {
+        "action": "Pushed code",
         "at": "2026-11-28T04:38:51Z",
         "key": "gitea:41652",
         "repo": "NuQloud-Public/nuqloud-ai",
@@ -36,18 +44,18 @@
       {
         "action": "Pushed code",
         "at": "2026-11-26T18:07:48Z",
-        "key": "gitea:41551",
-        "repo": "NuQloud-Public/nuqloud-ai",
-        "source": "Gitea",
-        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-11-26T18:07:48Z",
         "key": "gitea:41548",
         "repo": "NuQloud-Public/NuQloud-Computer",
         "source": "Gitea",
         "url": "https://gitea.qortal.link/NuQloud-Public/NuQloud-Computer"
+      },
+      {
+        "action": "Pushed code",
+        "at": "2026-11-26T18:07:48Z",
+        "key": "gitea:41551",
+        "repo": "NuQloud-Public/nuqloud-ai",
+        "source": "Gitea",
+        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
       },
       {
         "action": "Pushed code",
@@ -298,7 +306,7 @@
         "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
       }
     ],
-    "feed_updated_at": "2026-11-28T12:58:13Z",
+    "feed_updated_at": "2026-11-28T22:29:18Z",
     "heatmap": {
       "2025-11-22": 2,
       "2025-11-23": 1,
@@ -465,9 +473,9 @@
       "2026-11-25": 8,
       "2026-11-26": 11,
       "2026-11-27": 2,
-      "2026-11-28": 2
+      "2026-11-28": 3
     },
-    "heatmap_updated_at": "2026-11-28T12:58:13Z"
+    "heatmap_updated_at": "2026-11-28T22:29:18Z"
   },
   "github": {
     "events": [
@@ -1254,16 +1262,8 @@
         "repo": "crowetic/Qortal-Hub",
         "source": "GitHub",
         "url": "https://github.com/crowetic/Qortal-Hub"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-10-29T18:29:11Z",
-        "key": "github:25791517538",
-        "repo": "crowetic/qortal",
-        "source": "GitHub",
-        "url": "https://github.com/crowetic/qortal"
       }
     ],
-    "feed_updated_at": "2026-11-28T12:58:13Z"
+    "feed_updated_at": "2026-11-28T22:29:18Z"
   }
 }

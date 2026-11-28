@@ -45,15 +45,15 @@ A lot of my engineering happens outside GitHub. The projects and activity below 
 </p>
 
 <!-- CROWETIC:ACTIVITY:START -->
-**Last fetched:** Gitea 2026-11-28 12:58 UTC · GitHub 2026-11-28 12:58 UTC
+**Last fetched:** Gitea 2026-11-28 22:29 UTC · GitHub 2026-11-28 22:29 UTC
 
 | Date (UTC) | Forge | Public activity | Repository |
 |:---|:---|:---|:---|
 | 2026-11-28 | **Gitea** | Pushed code | [NuQloud-Public/nuqloud-ai](https://gitea.qortal.link/NuQloud-Public/nuqloud-ai) |
+| 2026-11-28 | **Gitea** | Pushed code | [NuQloud-Public/nuqloud-ai](https://gitea.qortal.link/NuQloud-Public/nuqloud-ai) |
 | 2026-11-28 | **Gitea** | Pushed code | [crowetic/QORTector-scripts](https://gitea.qortal.link/crowetic/QORTector-scripts) |
 | 2026-11-27 | **Gitea** | Pushed code | [NuQloud-Public/nuqloud-ai](https://gitea.qortal.link/NuQloud-Public/nuqloud-ai) |
 | 2026-11-27 | **Gitea** | Pushed code | [NuQloud-Public/NuQloud-talk-federated-files](https://gitea.qortal.link/NuQloud-Public/NuQloud-talk-federated-files) |
-| 2026-11-26 | **Gitea** | Pushed code | [NuQloud-Public/nuqloud-ai](https://gitea.qortal.link/NuQloud-Public/nuqloud-ai) |
 | 2026-11-26 | **Gitea** | Pushed code | [NuQloud-Public/NuQloud-Computer](https://gitea.qortal.link/NuQloud-Public/NuQloud-Computer) |
 | 2026-11-26 | **Gitea** | Pushed code | [NuQloud-Public/nuqloud-ai](https://gitea.qortal.link/NuQloud-Public/nuqloud-ai) |
 
