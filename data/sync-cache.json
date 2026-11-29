@@ -3,6 +3,14 @@
     "events": [
       {
         "action": "Pushed code",
+        "at": "2026-11-29T01:24:05Z",
+        "key": "gitea:41722",
+        "repo": "NuQloud-Public/nuqloud-ai",
+        "source": "Gitea",
+        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
+      },
+      {
+        "action": "Pushed code",
         "at": "2026-11-28T19:13:21Z",
         "key": "gitea:41676",
         "repo": "NuQloud-Public/nuqloud-ai",
@@ -280,33 +288,9 @@
         "repo": "NuQloud-Public/nuqloud-ai",
         "source": "Gitea",
         "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-11-22T05:59:24Z",
-        "key": "gitea:41169",
-        "repo": "crowetic/Qortal-Go-3.0",
-        "source": "Gitea",
-        "url": "https://gitea.qortal.link/crowetic/Qortal-Go-3.0"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-11-22T05:17:13Z",
-        "key": "gitea:41167",
-        "repo": "crowetic/Qortal-Go-3.0",
-        "source": "Gitea",
-        "url": "https://gitea.qortal.link/crowetic/Qortal-Go-3.0"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-11-22T03:34:18Z",
-        "key": "gitea:41159",
-        "repo": "NuQloud-Public/nuqloud-ai",
-        "source": "Gitea",
-        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
       }
     ],
-    "feed_updated_at": "2026-11-28T22:29:18Z",
+    "feed_updated_at": "2026-11-29T13:21:55Z",
     "heatmap": {
       "2025-11-22": 2,
       "2025-11-23": 1,
@@ -473,9 +457,10 @@
       "2026-11-25": 8,
       "2026-11-26": 11,
       "2026-11-27": 2,
-      "2026-11-28": 3
+      "2026-11-28": 3,
+      "2026-11-29": 1
     },
-    "heatmap_updated_at": "2026-11-28T22:29:18Z"
+    "heatmap_updated_at": "2026-11-29T13:21:55Z"
   },
   "github": {
     "events": [
@@ -1264,6 +1249,6 @@
         "url": "https://github.com/crowetic/Qortal-Hub"
       }
     ],
-    "feed_updated_at": "2026-11-28T22:29:18Z"
+    "feed_updated_at": "2026-11-29T13:21:55Z"
   }
 }
