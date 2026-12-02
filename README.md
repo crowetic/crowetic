@@ -45,17 +45,17 @@ A lot of my engineering happens outside GitHub. The projects and activity below 
 </p>
 
 <!-- CROWETIC:ACTIVITY:START -->
-**Last fetched:** Gitea 2026-12-01 06:51 UTC · GitHub 2026-12-01 06:51 UTC
+**Last fetched:** Gitea 2026-12-02 13:52 UTC · GitHub 2026-12-02 13:52 UTC
 
 | Date (UTC) | Forge | Public activity | Repository |
 |:---|:---|:---|:---|
-| 2026-12-01 | **Gitea** | Pushed code | [NuQloud-Public/nuqloud-ai](https://gitea.qortal.link/NuQloud-Public/nuqloud-ai) |
-| 2026-12-01 | **Gitea** | Pushed code | [NuQloud-Public/NuQloud-DataRoom](https://gitea.qortal.link/NuQloud-Public/NuQloud-DataRoom) |
-| 2026-12-01 | **Gitea** | Pushed code | [NuQloud-Public/NuQloud-DataRoom](https://gitea.qortal.link/NuQloud-Public/NuQloud-DataRoom) |
-| 2026-11-30 | **Gitea** | Pushed code | [NuQloud-Public/nuqloud-ai](https://gitea.qortal.link/NuQloud-Public/nuqloud-ai) |
-| 2026-11-30 | **Gitea** | Pushed code | [NuQloud-Public/NuQloud-DataRoom](https://gitea.qortal.link/NuQloud-Public/NuQloud-DataRoom) |
-| 2026-11-30 | **Gitea** | Pushed code | [NuQloud-Public/NuQloud-DataRoom](https://gitea.qortal.link/NuQloud-Public/NuQloud-DataRoom) |
-| 2026-11-30 | **Gitea** | Pushed code | [NuQloud-Public/NuQloud-DataRoom](https://gitea.qortal.link/NuQloud-Public/NuQloud-DataRoom) |
+| 2026-12-01 | **Gitea** | Pushed code | [NuQloud-Public/NuQloud-Talk-Embed](https://gitea.qortal.link/NuQloud-Public/NuQloud-Talk-Embed) |
+| 2026-12-01 | **Gitea** | Pushed code | [NuQloud-Public/NuQloud-Talk-Embed](https://gitea.qortal.link/NuQloud-Public/NuQloud-Talk-Embed) |
+| 2026-12-01 | **Gitea** | Pushed code | [NuQloud-Public/NuQloud-Talk-Embed](https://gitea.qortal.link/NuQloud-Public/NuQloud-Talk-Embed) |
+| 2026-12-01 | **Gitea** | Pushed code | [NuQloud-Public/NuQloud-Talk-Embed](https://gitea.qortal.link/NuQloud-Public/NuQloud-Talk-Embed) |
+| 2026-12-01 | **Gitea** | Pushed code | [NuQloud-Public/NuQloud-Talk-Embed](https://gitea.qortal.link/NuQloud-Public/NuQloud-Talk-Embed) |
+| 2026-12-01 | **GitHub** | Pushed code | [crowetic/Qortal-Hub](https://github.com/crowetic/Qortal-Hub) |
+| 2026-12-01 | **Gitea** | Created repository | [NuQloud-Public/NuQloud-Talk-Embed](https://gitea.qortal.link/NuQloud-Public/NuQloud-Talk-Embed) |
 
 <sub>Gitea includes public work in organizations such as NuQloud-Public. GitHub's public events endpoint covers recent activity (at most 30 days / 300 events). These are events, not an accurate cross-host commit count.</sub>
 <!-- CROWETIC:ACTIVITY:END -->
