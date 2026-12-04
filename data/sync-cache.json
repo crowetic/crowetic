@@ -3,6 +3,30 @@
     "events": [
       {
         "action": "Pushed code",
+        "at": "2026-12-03T23:09:55Z",
+        "key": "gitea:42374",
+        "repo": "NuQloud-Public/nuqloud-ai",
+        "source": "Gitea",
+        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
+      },
+      {
+        "action": "Pushed code",
+        "at": "2026-12-03T22:34:13Z",
+        "key": "gitea:42371",
+        "repo": "NuQloud-Public/nuqloud-ai",
+        "source": "Gitea",
+        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
+      },
+      {
+        "action": "Pushed code",
+        "at": "2026-12-03T19:12:12Z",
+        "key": "gitea:42358",
+        "repo": "NuQloud-Public/nuqloud-ai",
+        "source": "Gitea",
+        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
+      },
+      {
+        "action": "Pushed code",
         "at": "2026-12-03T04:35:38Z",
         "key": "gitea:42337",
         "repo": "NuQloud-Public/nuqloud-ai",
@@ -296,35 +320,11 @@
         "repo": "NuQloud-Public/NuQloud-talk-federated-files",
         "source": "Gitea",
         "url": "https://gitea.qortal.link/NuQloud-Public/NuQloud-talk-federated-files"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-11-26T18:07:48Z",
-        "key": "gitea:41548",
-        "repo": "NuQloud-Public/NuQloud-Computer",
-        "source": "Gitea",
-        "url": "https://gitea.qortal.link/NuQloud-Public/NuQloud-Computer"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-11-26T18:07:48Z",
-        "key": "gitea:41551",
-        "repo": "NuQloud-Public/nuqloud-ai",
-        "source": "Gitea",
-        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-11-26T17:50:03Z",
-        "key": "gitea:41542",
-        "repo": "NuQloud-Public/nuqloud-ai",
-        "source": "Gitea",
-        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
       }
     ],
-    "feed_updated_at": "2026-12-03T18:08:48Z",
+    "feed_updated_at": "2026-12-04T13:53:00Z",
     "heatmap": {
-      "2025-11-26": 5,
+      "2025-11-26": 2,
       "2025-11-27": 1,
       "2025-11-29": 1,
       "2025-11-30": 1,
@@ -490,9 +490,9 @@
       "2026-11-30": 10,
       "2026-12-01": 10,
       "2026-12-02": 4,
-      "2026-12-03": 5
+      "2026-12-03": 8
     },
-    "heatmap_updated_at": "2026-12-03T18:08:48Z"
+    "heatmap_updated_at": "2026-12-04T13:53:00Z"
   },
   "github": {
     "events": [
@@ -1159,16 +1159,8 @@
         "repo": "crowetic/qortal",
         "source": "GitHub",
         "url": "https://github.com/crowetic/qortal"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-11-03T20:44:02Z",
-        "key": "github:26271868219",
-        "repo": "crowetic/Q-Wallets",
-        "source": "GitHub",
-        "url": "https://github.com/crowetic/Q-Wallets"
       }
     ],
-    "feed_updated_at": "2026-12-03T18:08:48Z"
+    "feed_updated_at": "2026-12-04T13:53:00Z"
   }
 }
