@@ -3,6 +3,22 @@
     "events": [
       {
         "action": "Pushed code",
+        "at": "2026-12-05T18:21:13Z",
+        "key": "gitea:42496",
+        "repo": "NuQloud-Public/nuqloud-ai",
+        "source": "Gitea",
+        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
+      },
+      {
+        "action": "Pushed code",
+        "at": "2026-12-05T18:15:57Z",
+        "key": "gitea:42493",
+        "repo": "NuQloud-Public/nuqloud-ai",
+        "source": "Gitea",
+        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
+      },
+      {
+        "action": "Pushed code",
         "at": "2026-12-04T22:09:25Z",
         "key": "gitea:42457",
         "repo": "NuQloud-Public/nuqloud-ai",
@@ -338,7 +354,7 @@
         "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
       }
     ],
-    "feed_updated_at": "2026-12-05T13:18:37Z",
+    "feed_updated_at": "2026-12-05T22:41:42Z",
     "heatmap": {
       "2025-11-29": 1,
       "2025-11-30": 1,
@@ -438,7 +454,7 @@
       "2026-09-08": 17,
       "2026-09-09": 9,
       "2026-09-10": 5,
-      "2026-09-11": 6,
+      "2026-09-11": 5,
       "2026-09-12": 1,
       "2026-09-14": 4,
       "2026-09-15": 5,
@@ -505,12 +521,21 @@
       "2026-12-01": 10,
       "2026-12-02": 4,
       "2026-12-03": 8,
-      "2026-12-04": 6
+      "2026-12-04": 6,
+      "2026-12-05": 2
     },
-    "heatmap_updated_at": "2026-12-05T13:18:37Z"
+    "heatmap_updated_at": "2026-12-05T22:41:42Z"
   },
   "github": {
     "events": [
+      {
+        "action": "Pushed code",
+        "at": "2026-12-03T16:40:22Z",
+        "key": "github:29222605384",
+        "repo": "crowetic/Qortal-Hub",
+        "source": "GitHub",
+        "url": "https://github.com/crowetic/Qortal-Hub"
+      },
       {
         "action": "Pushed code",
         "at": "2026-12-02T00:27:26Z",
@@ -1176,6 +1201,6 @@
         "url": "https://github.com/crowetic/qortal"
       }
     ],
-    "feed_updated_at": "2026-12-05T13:18:37Z"
+    "feed_updated_at": "2026-12-05T22:41:42Z"
   }
 }
