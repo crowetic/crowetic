@@ -3,6 +3,46 @@
     "events": [
       {
         "action": "Pushed code",
+        "at": "2026-12-06T21:30:57Z",
+        "key": "gitea:42526",
+        "repo": "NuQloud-Public/nuqloud-ai",
+        "source": "Gitea",
+        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
+      },
+      {
+        "action": "Pushed code",
+        "at": "2026-12-06T18:42:27Z",
+        "key": "gitea:42520",
+        "repo": "NuQloud-Public/nuqloud-ai",
+        "source": "Gitea",
+        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
+      },
+      {
+        "action": "Pushed code",
+        "at": "2026-12-06T18:06:55Z",
+        "key": "gitea:42517",
+        "repo": "NuQloud-Public/nuqloud-ai",
+        "source": "Gitea",
+        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
+      },
+      {
+        "action": "Pushed code",
+        "at": "2026-12-06T17:06:02Z",
+        "key": "gitea:42514",
+        "repo": "NuQloud-Public/nuqloud-ai",
+        "source": "Gitea",
+        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
+      },
+      {
+        "action": "Pushed code",
+        "at": "2026-12-06T16:52:06Z",
+        "key": "gitea:42511",
+        "repo": "NuQloud-Public/nuqloud-ai",
+        "source": "Gitea",
+        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
+      },
+      {
+        "action": "Pushed code",
         "at": "2026-12-05T18:21:13Z",
         "key": "gitea:42496",
         "repo": "NuQloud-Public/nuqloud-ai",
@@ -338,7 +378,7 @@
         "url": "https://gitea.qortal.link/NuQloud-Public/NuQloud-docs"
       }
     ],
-    "feed_updated_at": "2026-12-06T13:28:06Z",
+    "feed_updated_at": "2026-12-06T22:46:49Z",
     "heatmap": {
       "2025-11-29": 1,
       "2025-11-30": 1,
@@ -506,9 +546,10 @@
       "2026-12-02": 4,
       "2026-12-03": 8,
       "2026-12-04": 6,
-      "2026-12-05": 2
+      "2026-12-05": 2,
+      "2026-12-06": 5
     },
-    "heatmap_updated_at": "2026-12-06T13:28:06Z"
+    "heatmap_updated_at": "2026-12-06T22:46:49Z"
   },
   "github": {
     "events": [
@@ -1185,6 +1226,6 @@
         "url": "https://github.com/crowetic/qortal"
       }
     ],
-    "feed_updated_at": "2026-12-06T13:28:06Z"
+    "feed_updated_at": "2026-12-06T22:46:49Z"
   }
 }
