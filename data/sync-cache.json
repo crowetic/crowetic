@@ -3,6 +3,38 @@
     "events": [
       {
         "action": "Pushed code",
+        "at": "2026-12-09T16:08:35Z",
+        "key": "gitea:42774",
+        "repo": "NuQloud-Public/nuqloud-ai",
+        "source": "Gitea",
+        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
+      },
+      {
+        "action": "Pushed code",
+        "at": "2026-12-09T04:17:49Z",
+        "key": "gitea:42748",
+        "repo": "NuQloud-Public/nuqloud-ai",
+        "source": "Gitea",
+        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
+      },
+      {
+        "action": "Pushed code",
+        "at": "2026-12-09T03:53:06Z",
+        "key": "gitea:42741",
+        "repo": "NuQloud-Public/nuqloud-ai",
+        "source": "Gitea",
+        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
+      },
+      {
+        "action": "Pushed code",
+        "at": "2026-12-09T03:35:38Z",
+        "key": "gitea:42735",
+        "repo": "NuQloud-Public/nuqloud-ai",
+        "source": "Gitea",
+        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
+      },
+      {
+        "action": "Pushed code",
         "at": "2026-12-08T20:42:47Z",
         "key": "gitea:42657",
         "repo": "NuQloud/NuMail",
@@ -274,7 +306,7 @@
         "url": "https://gitea.qortal.link/NuQloud-Public/NuQloud-DataRoom"
       }
     ],
-    "feed_updated_at": "2026-12-09T01:50:40Z",
+    "feed_updated_at": "2026-12-09T17:54:10Z",
     "heatmap": {
       "2025-12-03": 2,
       "2025-12-04": 6,
@@ -443,12 +475,21 @@
       "2026-12-05": 2,
       "2026-12-06": 5,
       "2026-12-07": 4,
-      "2026-12-08": 5
+      "2026-12-08": 5,
+      "2026-12-09": 4
     },
-    "heatmap_updated_at": "2026-12-09T01:50:40Z"
+    "heatmap_updated_at": "2026-12-09T17:54:10Z"
   },
   "github": {
     "events": [
+      {
+        "action": "Pushed code",
+        "at": "2026-12-08T19:21:15Z",
+        "key": "github:29577474591",
+        "repo": "Qortal/Q-Mintership-Alpha",
+        "source": "GitHub",
+        "url": "https://github.com/Qortal/Q-Mintership-Alpha"
+      },
       {
         "action": "Pull request activity",
         "at": "2026-12-08T19:21:15Z",
@@ -1058,6 +1099,6 @@
         "url": "https://github.com/crowetic/qortal"
       }
     ],
-    "feed_updated_at": "2026-12-09T01:50:40Z"
+    "feed_updated_at": "2026-12-09T17:54:10Z"
   }
 }
