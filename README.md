@@ -45,17 +45,17 @@ A lot of my engineering happens outside GitHub. The projects and activity below 
 </p>
 
 <!-- CROWETIC:ACTIVITY:START -->
-**Last fetched:** Gitea 2026-12-17 10:56 UTC · GitHub 2026-12-17 10:56 UTC
+**Last fetched:** Gitea 2026-12-17 20:33 UTC · GitHub 2026-12-17 20:33 UTC
 
 | Date (UTC) | Forge | Public activity | Repository |
 |:---|:---|:---|:---|
+| 2026-12-17 | **GitHub** | Pushed code | [crowetic/q-trade](https://github.com/crowetic/q-trade) |
 | 2026-12-17 | **GitHub** | Pushed code | [crowetic/Qortal-Hub](https://github.com/crowetic/Qortal-Hub) |
 | 2026-12-17 | **GitHub** | Created branch or tag | [crowetic/q-trade](https://github.com/crowetic/q-trade) |
 | 2026-12-17 | **GitHub** | Pushed code | [crowetic/qortal](https://github.com/crowetic/qortal) |
 | 2026-12-17 | **GitHub** | Pushed code | [crowetic/qortal](https://github.com/crowetic/qortal) |
 | 2026-12-17 | **GitHub** | Pushed code | [crowetic/Qortal-Hub](https://github.com/crowetic/Qortal-Hub) |
 | 2026-12-16 | **GitHub** | Pushed code | [crowetic/qortal](https://github.com/crowetic/qortal) |
-| 2026-12-16 | **Gitea** | Pushed code | [NuQloud-Public/nuqloud-ai](https://gitea.qortal.link/NuQloud-Public/nuqloud-ai) |
 
 <sub>Gitea includes public work in organizations such as NuQloud-Public. GitHub's public events endpoint covers recent activity (at most 30 days / 300 events). These are events, not an accurate cross-host commit count.</sub>
 <!-- CROWETIC:ACTIVITY:END -->

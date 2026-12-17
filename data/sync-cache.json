@@ -226,7 +226,7 @@
         "url": "https://gitea.qortal.link/NuQloud-Public/NuQloud-appointments"
       }
     ],
-    "feed_updated_at": "2026-12-17T10:56:59Z",
+    "feed_updated_at": "2026-12-17T20:33:32Z",
     "heatmap": {
       "2025-12-10": 2,
       "2025-12-12": 2,
@@ -402,10 +402,18 @@
       "2026-12-15": 3,
       "2026-12-16": 6
     },
-    "heatmap_updated_at": "2026-12-17T10:56:59Z"
+    "heatmap_updated_at": "2026-12-17T20:33:32Z"
   },
   "github": {
     "events": [
+      {
+        "action": "Pushed code",
+        "at": "2026-12-17T03:54:38Z",
+        "key": "github:30453928043",
+        "repo": "crowetic/q-trade",
+        "source": "GitHub",
+        "url": "https://github.com/crowetic/q-trade"
+      },
       {
         "action": "Pushed code",
         "at": "2026-12-17T03:48:04Z",
@@ -450,6 +458,22 @@
         "action": "Pushed code",
         "at": "2026-12-16T23:59:47Z",
         "key": "github:30399022714",
+        "repo": "crowetic/qortal",
+        "source": "GitHub",
+        "url": "https://github.com/crowetic/qortal"
+      },
+      {
+        "action": "Pushed code",
+        "at": "2026-12-16T22:09:20Z",
+        "key": "github:30465609837",
+        "repo": "crowetic/Qortal-Hub",
+        "source": "GitHub",
+        "url": "https://github.com/crowetic/Qortal-Hub"
+      },
+      {
+        "action": "Pushed code",
+        "at": "2026-12-16T04:22:43Z",
+        "key": "github:30430979095",
         "repo": "crowetic/qortal",
         "source": "GitHub",
         "url": "https://github.com/crowetic/qortal"
@@ -1159,6 +1183,6 @@
         "url": "https://github.com/crowetic/qortal"
       }
     ],
-    "feed_updated_at": "2026-12-17T10:56:59Z"
+    "feed_updated_at": "2026-12-17T20:33:32Z"
   }
 }
