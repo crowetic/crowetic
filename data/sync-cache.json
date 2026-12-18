@@ -170,7 +170,7 @@
         "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
       }
     ],
-    "feed_updated_at": "2026-12-18T10:31:13Z",
+    "feed_updated_at": "2026-12-18T20:30:55Z",
     "heatmap": {
       "2025-12-12": 2,
       "2025-12-13": 2,
@@ -345,10 +345,18 @@
       "2026-12-15": 3,
       "2026-12-16": 6
     },
-    "heatmap_updated_at": "2026-12-18T10:31:13Z"
+    "heatmap_updated_at": "2026-12-18T20:30:55Z"
   },
   "github": {
     "events": [
+      {
+        "action": "Pushed code",
+        "at": "2026-12-17T22:06:02Z",
+        "key": "github:30552272656",
+        "repo": "crowetic/ear-bump",
+        "source": "GitHub",
+        "url": "https://github.com/crowetic/ear-bump"
+      },
       {
         "action": "Pushed code",
         "at": "2026-12-17T21:28:40Z",
@@ -356,6 +364,22 @@
         "repo": "crowetic/ear-bump",
         "source": "GitHub",
         "url": "https://github.com/crowetic/ear-bump"
+      },
+      {
+        "action": "Pushed code",
+        "at": "2026-12-17T21:26:11Z",
+        "key": "github:30540675572",
+        "repo": "crowetic/ear-bump",
+        "source": "GitHub",
+        "url": "https://github.com/crowetic/ear-bump"
+      },
+      {
+        "action": "Pushed code",
+        "at": "2026-12-17T18:14:36Z",
+        "key": "github:30561715047",
+        "repo": "crowetic/qortal",
+        "source": "GitHub",
+        "url": "https://github.com/crowetic/qortal"
       },
       {
         "action": "Pushed code",
@@ -380,6 +404,14 @@
         "repo": "crowetic/qortal",
         "source": "GitHub",
         "url": "https://github.com/crowetic/qortal"
+      },
+      {
+        "action": "Pushed code",
+        "at": "2026-12-17T16:22:29Z",
+        "key": "github:30545617689",
+        "repo": "crowetic/Qortal-Hub",
+        "source": "GitHub",
+        "url": "https://github.com/crowetic/Qortal-Hub"
       },
       {
         "action": "Pushed code",
@@ -1102,6 +1134,6 @@
         "url": "https://github.com/crowetic/Qortal-Hub"
       }
     ],
-    "feed_updated_at": "2026-12-18T10:31:13Z"
+    "feed_updated_at": "2026-12-18T20:30:55Z"
   }
 }
