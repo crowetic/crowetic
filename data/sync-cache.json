@@ -3,6 +3,14 @@
     "events": [
       {
         "action": "Pushed code",
+        "at": "2026-12-19T02:13:53Z",
+        "key": "gitea:44102",
+        "repo": "NuQloud-Public/NuQloud-docs",
+        "source": "Gitea",
+        "url": "https://gitea.qortal.link/NuQloud-Public/NuQloud-docs"
+      },
+      {
+        "action": "Pushed code",
         "at": "2026-12-16T23:03:46Z",
         "key": "gitea:43738",
         "repo": "NuQloud-Public/nuqloud-ai",
@@ -120,57 +128,9 @@
         "repo": "NuQloud-Public/NuQloud-appointments",
         "source": "Gitea",
         "url": "https://gitea.qortal.link/NuQloud-Public/NuQloud-appointments"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-12-12T02:20:08Z",
-        "key": "gitea:42974",
-        "repo": "NuQloud-Public/nuqloud-ai",
-        "source": "Gitea",
-        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-12-11T23:36:06Z",
-        "key": "gitea:42940",
-        "repo": "NuQloud-Public/NuQloud-Computer",
-        "source": "Gitea",
-        "url": "https://gitea.qortal.link/NuQloud-Public/NuQloud-Computer"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-12-11T22:37:10Z",
-        "key": "gitea:42935",
-        "repo": "NuQloud-Public/NuQloud-Computer",
-        "source": "Gitea",
-        "url": "https://gitea.qortal.link/NuQloud-Public/NuQloud-Computer"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-12-11T17:41:05Z",
-        "key": "gitea:42912",
-        "repo": "NuQloud-Public/nuqloud-ai",
-        "source": "Gitea",
-        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-12-11T17:41:05Z",
-        "key": "gitea:42915",
-        "repo": "NuQloud-Public/NuQloud-Computer",
-        "source": "Gitea",
-        "url": "https://gitea.qortal.link/NuQloud-Public/NuQloud-Computer"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-12-11T16:39:24Z",
-        "key": "gitea:42902",
-        "repo": "NuQloud-Public/nuqloud-ai",
-        "source": "Gitea",
-        "url": "https://gitea.qortal.link/NuQloud-Public/nuqloud-ai"
       }
     ],
-    "feed_updated_at": "2026-12-18T20:30:55Z",
+    "feed_updated_at": "2026-12-19T10:00:52Z",
     "heatmap": {
       "2025-12-12": 2,
       "2025-12-13": 2,
@@ -343,9 +303,10 @@
       "2026-12-13": 2,
       "2026-12-14": 1,
       "2026-12-15": 3,
-      "2026-12-16": 6
+      "2026-12-16": 6,
+      "2026-12-19": 1
     },
-    "heatmap_updated_at": "2026-12-18T20:30:55Z"
+    "heatmap_updated_at": "2026-12-19T10:00:52Z"
   },
   "github": {
     "events": [
@@ -375,6 +336,22 @@
       },
       {
         "action": "Pushed code",
+        "at": "2026-12-17T20:50:41Z",
+        "key": "github:30582186586",
+        "repo": "crowetic/ear-bump",
+        "source": "GitHub",
+        "url": "https://github.com/crowetic/ear-bump"
+      },
+      {
+        "action": "Pushed code",
+        "at": "2026-12-17T18:29:05Z",
+        "key": "github:30622859539",
+        "repo": "crowetic/qortal",
+        "source": "GitHub",
+        "url": "https://github.com/crowetic/qortal"
+      },
+      {
+        "action": "Pushed code",
         "at": "2026-12-17T18:14:36Z",
         "key": "github:30561715047",
         "repo": "crowetic/qortal",
@@ -391,6 +368,22 @@
       },
       {
         "action": "Pushed code",
+        "at": "2026-12-17T16:55:22Z",
+        "key": "github:30609962397",
+        "repo": "crowetic/Qortal-Hub",
+        "source": "GitHub",
+        "url": "https://github.com/crowetic/Qortal-Hub"
+      },
+      {
+        "action": "Pushed code",
+        "at": "2026-12-17T16:53:50Z",
+        "key": "github:30609718552",
+        "repo": "crowetic/q-trade",
+        "source": "GitHub",
+        "url": "https://github.com/crowetic/q-trade"
+      },
+      {
+        "action": "Pushed code",
         "at": "2026-12-17T16:53:48Z",
         "key": "github:30472902555",
         "repo": "crowetic/qortal",
@@ -404,6 +397,14 @@
         "repo": "crowetic/qortal",
         "source": "GitHub",
         "url": "https://github.com/crowetic/qortal"
+      },
+      {
+        "action": "Pushed code",
+        "at": "2026-12-17T16:22:32Z",
+        "key": "github:30604825755",
+        "repo": "crowetic/q-trade",
+        "source": "GitHub",
+        "url": "https://github.com/crowetic/q-trade"
       },
       {
         "action": "Pushed code",
@@ -1028,112 +1029,8 @@
         "repo": "crowetic/Stashi-Wallet",
         "source": "GitHub",
         "url": "https://github.com/crowetic/Stashi-Wallet"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-11-19T02:36:10Z",
-        "key": "github:27601504147",
-        "repo": "crowetic/Q-Wallets",
-        "source": "GitHub",
-        "url": "https://github.com/crowetic/Q-Wallets"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-11-19T02:20:28Z",
-        "key": "github:27595501041",
-        "repo": "crowetic/qortal",
-        "source": "GitHub",
-        "url": "https://github.com/crowetic/qortal"
-      },
-      {
-        "action": "Pull request activity",
-        "at": "2026-11-19T02:16:17Z",
-        "key": "github:20592110345",
-        "repo": "Qortal/qortal",
-        "source": "GitHub",
-        "url": "https://github.com/Qortal/qortal"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-11-19T00:20:42Z",
-        "key": "github:27681773143",
-        "repo": "crowetic/qortal",
-        "source": "GitHub",
-        "url": "https://github.com/crowetic/qortal"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-11-19T00:08:25Z",
-        "key": "github:27734928180",
-        "repo": "crowetic/qortal",
-        "source": "GitHub",
-        "url": "https://github.com/crowetic/qortal"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-11-18T23:59:30Z",
-        "key": "github:27732396285",
-        "repo": "crowetic/qortal",
-        "source": "GitHub",
-        "url": "https://github.com/crowetic/qortal"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-11-18T23:14:38Z",
-        "key": "github:27741097083",
-        "repo": "crowetic/Qortal-Hub",
-        "source": "GitHub",
-        "url": "https://github.com/crowetic/Qortal-Hub"
-      },
-      {
-        "action": "Created branch or tag",
-        "at": "2026-11-18T23:13:56Z",
-        "key": "github:27719088495",
-        "repo": "crowetic/Q-Wallets",
-        "source": "GitHub",
-        "url": "https://github.com/crowetic/Q-Wallets"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-11-18T23:01:47Z",
-        "key": "github:27718066101",
-        "repo": "crowetic/Stashi-Wallet",
-        "source": "GitHub",
-        "url": "https://github.com/crowetic/Stashi-Wallet"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-11-18T22:58:56Z",
-        "key": "github:27739102375",
-        "repo": "crowetic/qortal",
-        "source": "GitHub",
-        "url": "https://github.com/crowetic/qortal"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-11-18T22:53:05Z",
-        "key": "github:27717102266",
-        "repo": "crowetic/Stashi-Wallet",
-        "source": "GitHub",
-        "url": "https://github.com/crowetic/Stashi-Wallet"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-11-18T22:24:52Z",
-        "key": "github:27723720905",
-        "repo": "Qortal/qortal",
-        "source": "GitHub",
-        "url": "https://github.com/Qortal/qortal"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-11-18T21:43:40Z",
-        "key": "github:27710890077",
-        "repo": "crowetic/Qortal-Hub",
-        "source": "GitHub",
-        "url": "https://github.com/crowetic/Qortal-Hub"
       }
     ],
-    "feed_updated_at": "2026-12-18T20:30:55Z"
+    "feed_updated_at": "2026-12-19T10:00:52Z"
   }
 }
