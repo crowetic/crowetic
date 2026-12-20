@@ -45,17 +45,17 @@ A lot of my engineering happens outside GitHub. The projects and activity below 
 </p>
 
 <!-- CROWETIC:ACTIVITY:START -->
-**Last fetched:** Gitea 2026-12-19 19:49 UTC · GitHub 2026-12-19 19:49 UTC
+**Last fetched:** Gitea 2026-12-20 10:06 UTC · GitHub 2026-12-20 10:06 UTC
 
 | Date (UTC) | Forge | Public activity | Repository |
 |:---|:---|:---|:---|
-| 2026-12-19 | **Gitea** | Pushed code | [NuQloud-Public/NuQloud-docs](https://gitea.qortal.link/NuQloud-Public/NuQloud-docs) |
-| 2026-12-17 | **GitHub** | Pushed code | [crowetic/ear-bump](https://github.com/crowetic/ear-bump) |
-| 2026-12-17 | **GitHub** | Pushed code | [crowetic/ear-bump](https://github.com/crowetic/ear-bump) |
-| 2026-12-17 | **GitHub** | Pushed code | [crowetic/ear-bump](https://github.com/crowetic/ear-bump) |
-| 2026-12-17 | **GitHub** | Pushed code | [crowetic/ear-bump](https://github.com/crowetic/ear-bump) |
-| 2026-12-17 | **GitHub** | Pushed code | [crowetic/ear-bump](https://github.com/crowetic/ear-bump) |
-| 2026-12-17 | **GitHub** | Pushed code | [crowetic/qortal](https://github.com/crowetic/qortal) |
+| 2026-12-20 | **GitHub** | Published release | [Qortal/Qortal-Hub](https://github.com/Qortal/Qortal-Hub) |
+| 2026-12-19 | **GitHub** | Pull request activity | [Qortal/Qortal-Hub](https://github.com/Qortal/Qortal-Hub) |
+| 2026-12-19 | **GitHub** | Pull request activity | [Qortal/Qortal-Hub](https://github.com/Qortal/Qortal-Hub) |
+| 2026-12-19 | **GitHub** | Pull request activity | [Qortal/Qortal-Hub](https://github.com/Qortal/Qortal-Hub) |
+| 2026-12-19 | **GitHub** | Published release | [Qortal/qortal](https://github.com/Qortal/qortal) |
+| 2026-12-19 | **GitHub** | Pull request activity | [Qortal/Qortal-Hub](https://github.com/Qortal/Qortal-Hub) |
+| 2026-12-19 | **GitHub** | Pull request activity | [Qortal/Qortal-Hub](https://github.com/Qortal/Qortal-Hub) |
 
 <sub>Gitea includes public work in organizations such as NuQloud-Public. GitHub's public events endpoint covers recent activity (at most 30 days / 300 events). These are events, not an accurate cross-host commit count.</sub>
 <!-- CROWETIC:ACTIVITY:END -->
