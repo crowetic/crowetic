@@ -45,17 +45,17 @@ A lot of my engineering happens outside GitHub. The projects and activity below 
 </p>
 
 <!-- CROWETIC:ACTIVITY:START -->
-**Last fetched:** Gitea 2026-12-20 20:03 UTC · GitHub 2026-12-20 20:03 UTC
+**Last fetched:** Gitea 2026-12-21 11:47 UTC · GitHub 2026-12-21 11:47 UTC
 
 | Date (UTC) | Forge | Public activity | Repository |
 |:---|:---|:---|:---|
+| 2026-12-20 | **GitHub** | Pushed code | [crowetic/Q-Wallets](https://github.com/crowetic/Q-Wallets) |
 | 2026-12-20 | **GitHub** | Pushed code | [crowetic/q-trade](https://github.com/crowetic/q-trade) |
 | 2026-12-20 | **GitHub** | Published release | [Qortal/Qortal-Hub](https://github.com/Qortal/Qortal-Hub) |
+| 2026-12-19 | **GitHub** | Pushed code | [crowetic/Qortal-Hub](https://github.com/crowetic/Qortal-Hub) |
 | 2026-12-19 | **GitHub** | Pull request activity | [Qortal/Qortal-Hub](https://github.com/Qortal/Qortal-Hub) |
 | 2026-12-19 | **GitHub** | Pushed code | [crowetic/Qortal-Hub](https://github.com/crowetic/Qortal-Hub) |
 | 2026-12-19 | **GitHub** | Pushed code | [Qortal/Qortal-Hub](https://github.com/Qortal/Qortal-Hub) |
-| 2026-12-19 | **GitHub** | Pull request activity | [Qortal/Qortal-Hub](https://github.com/Qortal/Qortal-Hub) |
-| 2026-12-19 | **GitHub** | Pull request activity | [Qortal/Qortal-Hub](https://github.com/Qortal/Qortal-Hub) |
 
 <sub>Gitea includes public work in organizations such as NuQloud-Public. GitHub's public events endpoint covers recent activity (at most 30 days / 300 events). These are events, not an accurate cross-host commit count.</sub>
 <!-- CROWETIC:ACTIVITY:END -->
