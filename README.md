@@ -45,17 +45,17 @@ A lot of my engineering happens outside GitHub. The projects and activity below 
 </p>
 
 <!-- CROWETIC:ACTIVITY:START -->
-**Last fetched:** Gitea 2026-12-23 11:27 UTC · GitHub 2026-12-23 11:27 UTC
+**Last fetched:** Gitea 2026-12-23 21:18 UTC · GitHub 2026-12-23 21:18 UTC
 
 | Date (UTC) | Forge | Public activity | Repository |
 |:---|:---|:---|:---|
-| 2026-12-21 | **GitHub** | Pushed code | [crowetic/qortal](https://github.com/crowetic/qortal) |
-| 2026-12-20 | **GitHub** | Pushed code | [crowetic/Q-Wallets](https://github.com/crowetic/Q-Wallets) |
-| 2026-12-20 | **GitHub** | Pushed code | [crowetic/q-trade](https://github.com/crowetic/q-trade) |
-| 2026-12-20 | **GitHub** | Published release | [Qortal/Qortal-Hub](https://github.com/Qortal/Qortal-Hub) |
-| 2026-12-19 | **GitHub** | Pushed code | [crowetic/Qortal-Hub](https://github.com/crowetic/Qortal-Hub) |
-| 2026-12-19 | **GitHub** | Pull request activity | [Qortal/Qortal-Hub](https://github.com/Qortal/Qortal-Hub) |
-| 2026-12-19 | **GitHub** | Pushed code | [crowetic/Qortal-Hub](https://github.com/crowetic/Qortal-Hub) |
+| 2026-12-23 | **GitHub** | Pull request activity | [Qortal/Qortal-Hub](https://github.com/Qortal/Qortal-Hub) |
+| 2026-12-23 | **GitHub** | Pushed code | [crowetic/qortal](https://github.com/crowetic/qortal) |
+| 2026-12-23 | **GitHub** | Pull request activity | [Qortal/Qortal-Hub](https://github.com/Qortal/Qortal-Hub) |
+| 2026-12-23 | **GitHub** | Pull request activity | [Qortal/Qortal-Hub](https://github.com/Qortal/Qortal-Hub) |
+| 2026-12-23 | **Gitea** | Pushed code | [NuQloud-Public/NuQloud-docs](https://gitea.qortal.link/NuQloud-Public/NuQloud-docs) |
+| 2026-12-23 | **Gitea** | Pushed code | [NuQloud-Public/NuQloud-docs](https://gitea.qortal.link/NuQloud-Public/NuQloud-docs) |
+| 2026-12-23 | **GitHub** | Pull request activity | [Qortal/Qortal-Hub](https://github.com/Qortal/Qortal-Hub) |
 
 <sub>Gitea includes public work in organizations such as NuQloud-Public. GitHub's public events endpoint covers recent activity (at most 30 days / 300 events). These are events, not an accurate cross-host commit count.</sub>
 <!-- CROWETIC:ACTIVITY:END -->
