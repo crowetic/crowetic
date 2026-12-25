@@ -26,9 +26,8 @@
         "url": "https://gitea.qortal.link/NuQloud-Public/NuQloud-docs"
       }
     ],
-    "feed_updated_at": "2026-12-25T11:30:07Z",
+    "feed_updated_at": "2026-12-25T21:18:16Z",
     "heatmap": {
-      "2025-12-17": 7,
       "2025-12-20": 3,
       "2025-12-22": 7,
       "2025-12-24": 1,
@@ -199,7 +198,7 @@
       "2026-12-19": 1,
       "2026-12-23": 2
     },
-    "heatmap_updated_at": "2026-12-25T11:30:07Z"
+    "heatmap_updated_at": "2026-12-25T21:18:16Z"
   },
   "github": {
     "events": [
@@ -954,24 +953,8 @@
         "repo": "crowetic/Qortal-Hub",
         "source": "GitHub",
         "url": "https://github.com/crowetic/Qortal-Hub"
-      },
-      {
-        "action": "Pushed code",
-        "at": "2026-11-25T18:15:05Z",
-        "key": "github:28420910933",
-        "repo": "Qortal/qortal",
-        "source": "GitHub",
-        "url": "https://github.com/Qortal/qortal"
-      },
-      {
-        "action": "Pull request activity",
-        "at": "2026-11-25T18:15:03Z",
-        "key": "github:21293564136",
-        "repo": "Qortal/qortal",
-        "source": "GitHub",
-        "url": "https://github.com/Qortal/qortal"
       }
     ],
-    "feed_updated_at": "2026-12-25T11:30:07Z"
+    "feed_updated_at": "2026-12-25T21:18:16Z"
   }
 }
